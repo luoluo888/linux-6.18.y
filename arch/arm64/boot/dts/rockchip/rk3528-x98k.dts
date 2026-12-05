@@ -17,9 +17,8 @@
 		mmc0 = &sdmmc;
 		mmc1 = &sdhci;
 		mmc2 = &sdio0;
-    
 		serial0 = &uart0;
-    serial3 = &uart3;
+		serial3 = &uart3;
 	};
 
 	chosen {
